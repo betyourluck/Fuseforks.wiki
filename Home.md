@@ -92,8 +92,8 @@ API keys are stored in the **OS credential store** (via `keyring`), never in con
 
 ## Screenshots
 
-![Japanese Light](images/fuseforks.webp)
-![English Dark](images/fuseforks_en.webp)
+![Japanese Light](https://github.com/betyourluck/Fuseforks/raw/main/images/fuseforks.webp)
+![English Dark](https://github.com/betyourluck/Fuseforks/raw/main/images/fuseforks_en.webp)
 
 ---
 
